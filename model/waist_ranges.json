@@ -1,0 +1,178 @@
+{
+ "method": "Waist: the solids of the cross (user's base-link), the rear body (user's body-back) and the generated front body are voxelized at\n0.5 mm (assets/voxels.npz, by build.py). For each waist pose the voxel centres of one part are moved into the other part's frame\nand looked up in its grid; a pose collides when more than MIN_HITS voxels (MIN_HITS x 0.125 mm^3) overlap. Voxels within\nBEARING mm of the joint axis being moved are left out: there the parts meet on purpose (servo horn on the ear, idler boss in the\near hole). Resolution: an overlap shows once two parts interpenetrate by about one voxel (0.5 mm); the reported limit angles are\ngood to about +-0.01 rad plus that. The servo cases, the battery and the controller board ride along as boxes (the board as its\nfull 50.8 x 43.2 x 12 mm envelope on the cross). Before the waist sweep, the four ways of mounting the board vertically on the\ncross (front or back face, 50.8 side vertical or across) are each swept against the moving bodies (\"board_faces\").",
+ "min_hits": 8,
+ "bearing_mm": 13.0,
+ "board_faces": {
+  "front face, 50.8 vertical": {
+   "box_lo": [
+    24.5,
+    -21.6,
+    -25.4
+   ],
+   "box_hi": [
+    36.5,
+    21.6,
+    25.4
+   ],
+   "waist_yaw": [
+    -1.89,
+    1.89
+   ],
+   "waist_yaw (shell only)": [
+    -1.89,
+    1.89
+   ],
+   "waist_pitch": [
+    -2.0,
+    2.0
+   ],
+   "waist_pitch (shell only)": [
+    -2.0,
+    2.0
+   ]
+  },
+  "front face, 50.8 across": {
+   "box_lo": [
+    24.5,
+    -25.4,
+    -21.6
+   ],
+   "box_hi": [
+    36.5,
+    25.4,
+    21.6
+   ],
+   "waist_yaw": [
+    -1.91,
+    1.91
+   ],
+   "waist_yaw (shell only)": [
+    -2.0,
+    2.0
+   ],
+   "waist_pitch": [
+    -0.07,
+    0.07
+   ],
+   "waist_pitch (shell only)": [
+    -0.07,
+    0.07
+   ]
+  },
+  "back face, 50.8 vertical": {
+   "box_lo": [
+    -23.0,
+    -21.6,
+    -25.4
+   ],
+   "box_hi": [
+    -11.0,
+    21.6,
+    25.4
+   ],
+   "waist_yaw": [
+    -0.26,
+    0.26
+   ],
+   "waist_yaw (shell only)": [
+    -2.0,
+    2.0
+   ],
+   "waist_pitch": [
+    -2.0,
+    2.0
+   ],
+   "waist_pitch (shell only)": [
+    -2.0,
+    2.0
+   ]
+  },
+  "back face, 50.8 across": {
+   "box_lo": [
+    -23.0,
+    -25.4,
+    -21.6
+   ],
+   "box_hi": [
+    -11.0,
+    25.4,
+    21.6
+   ],
+   "waist_yaw": [
+    -0.26,
+    0.26
+   ],
+   "waist_yaw (shell only)": [
+    -2.0,
+    2.0
+   ],
+   "waist_pitch": [
+    -2.0,
+    2.0
+   ],
+   "waist_pitch (shell only)": [
+    -2.0,
+    2.0
+   ]
+  }
+ },
+ "single": {
+  "yaw_vs_cross": [
+   -1.89,
+   1.89
+  ],
+  "pitch_vs_cross": [
+   -2.0,
+   2.0
+  ],
+  "yaw_front_vs_rear(pitch 0)": [
+   -1.65,
+   1.65
+  ],
+  "pitch_front_vs_rear(yaw 0)": [
+   -1.66,
+   1.66
+  ]
+ },
+ "single_free": {
+  "waist_yaw": [
+   -1.65,
+   1.65
+  ],
+  "waist_pitch": [
+   -1.66,
+   1.66
+  ]
+ },
+ "both_scale": 0.5599999999999996,
+ "mjcf": {
+  "waist_yaw": [
+   -0.924,
+   0.924
+  ],
+  "waist_pitch": [
+   -0.93,
+   0.93
+  ]
+ },
+ "corners_07": {
+  "yaw -0.70 pitch -0.70": 0,
+  "yaw -0.70 pitch +0.70": 0,
+  "yaw +0.70 pitch -0.70": 0,
+  "yaw +0.70 pitch +0.70": 0
+ },
+ "legs": {
+  "front_alone": [],
+  "rear_alone": [],
+  "boundary_front_to_rear_max": {
+   "1.0": -0.918,
+   "1.2": -1.058,
+   "1.4": -1.238,
+   "1.6": -1.518,
+   "1.8": -1.678,
+   "2.0": -1.838,
+   "2.2": -2.098
+  },
+  "symmetric_first_touch": 0.922
+ }
+}

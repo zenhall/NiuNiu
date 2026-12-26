@@ -1,0 +1,53 @@
+{
+ "base": {
+  "parts": {
+   "cross": 18.0,
+   "servo_yaw": 9.0,
+   "servo_pitch": 9.0,
+   "board": 14.0
+  },
+  "mass": 50.0,
+  "com_mm": [
+   15.31,
+   2.69,
+   2.67
+  ]
+ },
+ "rear": {
+  "parts": {
+   "body_back": 27.5,
+   "servo_rear_L": 9.0,
+   "servo_rear_R": 9.0,
+   "battery": 60.0,
+   "wires": 4.0
+  },
+  "mass": 109.5,
+  "com_mm": [
+   -54.93,
+   -0.05,
+   -12.81
+  ]
+ },
+ "front": {
+  "parts": {
+   "body_front": 30.6,
+   "servo_front_L": 9.0,
+   "servo_front_R": 9.0,
+   "wires": 4.0
+  },
+  "mass": 52.6,
+  "com_mm": [
+   53.67,
+   -0.43,
+   0.0
+  ]
+ },
+ "leg": {
+  "mass": 1.9,
+  "com_mm": [
+   -0.0,
+   -0.01,
+   -38.82
+  ]
+ }
+}

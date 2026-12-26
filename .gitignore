@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+firmware/.pio/
+sim/runs/
+sim/video/
+model/renders/
+robot_logs/
+MUJOCO_LOG.TXT
