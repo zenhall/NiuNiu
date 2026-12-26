@@ -2,9 +2,11 @@
 
 <table>
   <tr>
-    <td align="center" width="33%"><img src="docs/images/niuniu.jpg" alt="NiuNiu 实物" width="280"><br>实物（卸力时腰会塌下去）</td>
-    <td align="center" width="33%"><img src="docs/images/niuniu-sim.jpg" alt="NiuNiu 仿真模型" width="280"><br>仿真模型</td>
-    <td align="center" width="33%"><img src="docs/images/walk-sim.gif" alt="NiuNiu 在仿真里行走" width="280"><br>行走策略（MuJoCo 仿真）</td>
+    <td align="center" width="50%"><img src="docs/images/niuniu.jpg" alt="NiuNiu 实物" width="380"><br>实物（卸力时腰会塌下去）</td>
+    <td align="center" width="50%"><img src="docs/images/niuniu-sim.jpg" alt="NiuNiu 仿真模型" width="380"><br>仿真模型</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><img src="docs/images/walk-sim.gif" alt="NiuNiu 在仿真里行走" width="380"><br>行走策略（MuJoCo 仿真）</td>
   </tr>
 </table>
 
